@@ -1,6 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-  document.body.classList.add('js-ready');
-
   const header = document.querySelector('.site-header');
   const updateHeaderState = () => {
     if (!header) return;
@@ -55,23 +53,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  const revealItems = document.querySelectorAll('[data-reveal]');
-  if (revealItems.length && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries, obs) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('revealed');
-          obs.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.14,
-      rootMargin: '0px 0px -30px 0px'
+  // Photo viewer
+  const links = [...document.querySelectorAll('.image-card > a')];
+  if (links.length && window.HTMLDialogElement) {
+    const box = document.createElement('dialog');
+    box.className = 'viewer';
+    box.innerHTML = '<img alt=""><p></p><div><button class="btn" type="button" data-step="-1">Previous</button><button class="btn" type="button" data-step="1">Next</button><button class="btn" type="button" data-close>Close</button></div>';
+    document.body.append(box);
+    let at = 0;
+    const show = (i) => {
+      at = (i + links.length) % links.length;
+      const img = links[at].querySelector('img');
+      box.querySelector('img').src = links[at].getAttribute('href');
+      box.querySelector('img').alt = img.alt;
+      const cap = links[at].parentElement.querySelector('figcaption');
+      box.querySelector('p').textContent = cap ? cap.textContent : '';
+    };
+    links.forEach((link, i) => link.addEventListener('click', (event) => {
+      event.preventDefault();
+      show(i);
+      box.showModal();
+    }));
+    box.addEventListener('click', (event) => {
+      if (event.target === box || event.target.closest('[data-close]')) box.close();
+      const step = event.target.closest('[data-step]');
+      if (step) show(at + Number(step.dataset.step));
     });
-
-    revealItems.forEach((item) => observer.observe(item));
-  } else {
-    revealItems.forEach((item) => item.classList.add('revealed'));
+    box.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') show(at - 1);
+      if (event.key === 'ArrowRight') show(at + 1);
+    });
   }
 
   const year = document.getElementById('year');

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PhD project of Muhammad Noman Ashraf at Khalifa University on synchronization, harmonics and stability of grid-connected inverters.">
+<title>Power Quality Enhancement for Grid Connected Inverters in Renewable Energy Systems | Muhammad Noman Ashraf</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page-shell">
+<header class="site-header">
+<div class="container nav-wrap">
+<a class="brand" href="index.html">
+<img alt="" class="brand-avatar" src="assets/img/portrait.jpg">
+<span class="brand-copy"><strong>Muhammad Noman Ashraf</strong><span>Postdoctoral Researcher, TU Delft</span></span>
+</a>
+<button aria-expanded="false" class="nav-toggle" data-nav-toggle type="button">Menu</button>
+<nav aria-label="Main" class="site-nav" data-site-nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+<li><a href="publications.html">Publications</a></li>
+<li><a href="industrial-experience.html">Industry</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="teaching.html">Teaching</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="container project-hero-grid">
+<div><span class="eyebrow">PhD project · Khalifa University · 2022–2026</span><h1>Power Quality Enhancement for Grid Connected Inverters in Renewable Energy Systems</h1><p class="lead">My PhD project, supervised by Prof. Mohamed Shawky El Moursi. It covers how grid-connected inverters synchronize, keep their current clean, and stay stable in grids with many converters.</p><div class="button-row"><a class="btn primary" href="#papers">Papers</a><a class="btn" href="projects.html">All projects</a></div></div>
+<figure class="image-card card wide"><a href="assets/img/vohc-setup.jpg"><img src="assets/img/vohc-setup.jpg" alt="Two-inverter microgrid built for the experiments" width="1200" height="748" loading="lazy"></a><figcaption>Two-inverter microgrid built for the experiments</figcaption></figure>
+</div></section>
+<section class="section"><div class="container">
+<div class="metrics">
+<article class="metric-card"><strong>4</strong><span>first-author papers in IEEE Transactions</span></article>
+<article class="metric-card"><strong>3</strong><span>more journal papers with colleagues</span></article>
+<article class="metric-card"><strong>2.42%</strong><span>current THD at 25% load, down from 18.40%</span></article>
+<article class="metric-card"><strong>5 ms</strong><span>approximate PLL settling after a phase jump</span></article>
+</div>
+</div></section>
+<section class="section section-accent"><div class="container">
+<div class="section-head"><div><span class="eyebrow">Contributions</span><h2>Four parts of the project</h2></div></div>
+<div class="grid-2 stretch"><article class="card project-feature"><span class="eyebrow">1 · Synchronization</span><h3>A PLL based on the Andronov–Hopf oscillator</h3><p>VO-PLL replaces the PI controller of a standard PLL with a nonlinear oscillator. It stays fast and accurate in weak and distorted grids.</p><div class="card-photo"><figure class="image-card card fit"><a href="assets/img/vopll-phase-jump.png"><img src="assets/img/vopll-phase-jump.png" alt="Phase error after a 10° phase jump" width="1400" height="449" loading="lazy"></a><figcaption>Phase error after a 10° phase jump</figcaption></figure>
+</div><p class="pub-meta">Andronov–Hopf Oscillator-Based Phase-Locked Loop for Three-Phase Grid Connected Inverters. <i>IEEE Transactions on Power Electronics, vol. 40, no. 6, pp. 7634–7639, 2025</i>.</p><div class="button-row"><a class="btn primary" href="project-vo-pll.html">Method and results</a><a class="btn" href="https://doi.org/10.1109/TPEL.2025.3531901">Paper</a></div></article>
+<article class="card project-feature"><span class="eyebrow">2 · Power quality</span><h3>Harmonic compensation with the same oscillator</h3><p>VO-HC extracts the fundamental current and cancels the harmonics that remain, without tuning a controller for each harmonic.</p><div class="card-photo"><figure class="image-card card fit"><a href="assets/img/vohc-25.png"><img src="assets/img/vohc-25.png" alt="Grid current before and after VO-HC, 25% load" width="1400" height="897" loading="lazy"></a><figcaption>Grid current before and after VO-HC, 25% load</figcaption></figure>
+</div><p class="pub-meta">Andronov-Hopf Oscillator Based Harmonic Elimination Scheme for Grid-Connected Inverters. <i>IEEE Transactions on Smart Grid, vol. 17, no. 5, pp. 4082–4096, 2026</i>.</p><div class="button-row"><a class="btn primary" href="project-vo-hc.html">Method and results</a><a class="btn" href="https://doi.org/10.1109/TSG.2026.3674889">Paper</a></div></article>
+<article class="card project-feature"><span class="eyebrow">3 · Grid-forming control</span><h3>Damping oscillations between converters</h3><p>Grid-forming converters can oscillate against each other. This method adds energy-based feedback, computed locally in each converter, to standard droop control.</p><p class="pub-meta">An Adaptive Energy-Shaping Grid-Forming Strategy for Damping Inter-Converter Oscillations. <i>IEEE Transactions on Industry Applications, early access, 2026</i>.</p><div class="button-row"><a class="btn primary" href="https://doi.org/10.1109/TIA.2026.3738699">Paper</a></div></article>
+<article class="card project-feature"><span class="eyebrow">4 · Security</span><h3>Intrusion detection for grid-forming converters</h3><p>An attack on a fast converter has to be detected before the converter becomes unstable. This work ties the detection time to that limit.</p><p class="pub-meta">Attack-to-Instability Constrained Intrusion Detection for Grid-Forming Converters. <i>IEEE Transactions on Power Electronics, vol. 42, no. 1, pp. 41–47, 2027 (online 2026)</i>.</p><div class="button-row"><a class="btn primary" href="https://doi.org/10.1109/TPEL.2026.3708673">Paper</a></div></article>
+</div>
+</div></section>
+<section class="section group" id="papers"><div class="container">
+<div class="section-head"><div><span class="eyebrow">Publications</span><h2>Papers from the project</h2></div></div>
+<div class="grid-2 stretch"><article class="publication-section card"><h2>First author</h2><ol class="publication-list">
+<li><strong>An Adaptive Energy-Shaping Grid-Forming Strategy for Damping Inter-Converter Oscillations</strong><span><b>M. N. Ashraf</b>, M. S. El Moursi, K. Al Hosani, A. Al-Durra</span><span class="v">IEEE Transactions on Industry Applications, early access, 2026</span><a href="https://doi.org/10.1109/TIA.2026.3738699">DOI</a></li>
+<li><strong>Attack-to-Instability Constrained Intrusion Detection for Grid-Forming Converters</strong><span><b>M. N. Ashraf</b>, M. S. El Moursi, K. Al Hosani, A. Al-Durra</span><span class="v">IEEE Transactions on Power Electronics, vol. 42, no. 1, pp. 41–47, 2027 (online 2026)</span><a href="https://doi.org/10.1109/TPEL.2026.3708673">DOI</a></li>
+<li><strong>Andronov-Hopf Oscillator Based Harmonic Elimination Scheme for Grid-Connected Inverters</strong><span><b>M. N. Ashraf</b>, M. S. El Moursi, K. Al Hosani, A. Al-Durra</span><span class="v">IEEE Transactions on Smart Grid, vol. 17, no. 5, pp. 4082–4096, 2026</span><a href="https://doi.org/10.1109/TSG.2026.3674889">DOI</a><a href="project-vo-hc.html">Details</a></li>
+<li><strong>Andronov–Hopf Oscillator-Based Phase-Locked Loop for Three-Phase Grid Connected Inverters</strong><span><b>M. N. Ashraf</b>, M. S. El Moursi, K. Al Hosani, A. Al-Durra</span><span class="v">IEEE Transactions on Power Electronics, vol. 40, no. 6, pp. 7634–7639, 2025</span><a href="https://doi.org/10.1109/TPEL.2025.3531901">DOI</a><a href="project-vo-pll.html">Details</a></li>
+</ol>
+</article><article class="publication-section card"><h2>With colleagues</h2><ol class="publication-list">
+<li><strong>Adaptive Control Strategy for VSC-HVDC-Connected Offshore Wind Power Plant to Ride Through Coupled Voltage and Frequency Disturbance Events</strong><span>M. M. Kabsha, M. S. El Moursi, <b>M. N. Ashraf</b>, T. H. M. El-Fouly, A. Al-Durra</span><span class="v">IEEE Transactions on Power Delivery, early access, 2026</span><a href="https://doi.org/10.1109/TPWRD.2026.3725917">DOI</a></li>
+<li><strong>A Novel Control Strategy for Hydrogen Electrolyzer to Ride-Through Coupled Frequency and Voltage Disturbance Events</strong><span>M. M. Kabsha, <b>M. N. Ashraf</b>, M. S. El Moursi, T. H. M. El-Fouly, A. Al-Durra</span><span class="v">IEEE Transactions on Industry Applications, vol. 62, no. 6, pp. 9411–9426, 2026</span><a href="https://doi.org/10.1109/TIA.2026.3676499">DOI</a></li>
+<li><strong>Estimation of Effective Time-Varying Inertia Using Observable Measurements via an Adaptive Transformer-BiLSTM Framework</strong><span>A. O. Muhammed, <b>M. N. Ashraf</b>, M. S. El Moursi</span><span class="v">IEEE Access, vol. 14, pp. 141334–141351, 2026</span><a href="https://doi.org/10.1109/ACCESS.2026.3726812">DOI</a></li>
+<li><strong>Transient Stability Improvement for Grid Forming Converter Operating as DC Voltage Controller in HVDC System</strong><span>Biyadgie et al., including <b>M. N. Ashraf</b></span><span class="v">Submitted to IEEE Transactions on Power Electronics</span></li>
+</ol>
+</article></div>
+</div></section>
+<section class="section section-accent"><div class="container">
+<div class="section-head"><div><span class="eyebrow">Photos</span><h2>Lab and defense</h2></div><a class="text-link" href="gallery.html#ku">Full gallery</a></div>
+<div class="grid-3 photos">
+<figure class="image-card card "><a href="assets/img/defense.jpg"><img src="assets/img/defense.jpg" alt="PhD defense, April 2026" width="1200" height="900" loading="lazy"></a><figcaption>PhD defense, April 2026</figcaption></figure>
+<figure class="image-card card "><a href="assets/img/defense-talk.jpg"><img src="assets/img/defense-talk.jpg" alt="Presenting the research at the defense" width="1200" height="900" loading="lazy"></a><figcaption>Presenting the research at the defense</figcaption></figure>
+<figure class="image-card card "><a href="assets/img/lab-20kw.jpg"><img src="assets/img/lab-20kw.jpg" alt="20 kW converter bench" width="1157" height="868" loading="lazy"></a><figcaption>20 kW converter bench</figcaption></figure>
+<figure class="image-card card "><a href="assets/img/opal-rt.jpg"><img src="assets/img/opal-rt.jpg" alt="OPAL-RT hardware-in-the-loop setup" width="768" height="1024" loading="lazy"></a><figcaption>OPAL-RT hardware-in-the-loop setup</figcaption></figure>
+<figure class="image-card card "><a href="assets/img/phd-setup.jpg"><img src="assets/img/phd-setup.jpg" alt="Test setup I built" width="1024" height="768" loading="lazy"></a><figcaption>Test setup I built</figcaption></figure>
+<figure class="image-card card "><a href="assets/img/phd-bench.jpg"><img src="assets/img/phd-bench.jpg" alt="Workbench" width="1024" height="768" loading="lazy"></a><figcaption>Workbench</figcaption></figure>
+</div>
+</div></section>
+</main>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div><strong>Muhammad Noman Ashraf</strong><p class="footer-copy">Postdoctoral Researcher, TU Delft, Netherlands</p></div>
+<div class="inline-links"><a href="mailto:m.n.ashraf@tudelft.nl">m.n.ashraf@tudelft.nl</a><a href="https://scholar.google.com/citations?hl=en&amp;user=uXgbWVsAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a><a href="publications.html">Publications</a><a href="gallery.html">Gallery</a></div>
+<div class="small">© <span id="year">2026</span> Muhammad Noman Ashraf</div>
+</div>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
