@@ -1185,3 +1185,18 @@ dialog.viewer div { display: flex; justify-content: center; gap: 0.5rem; }
 .section { padding: 1.6rem 0; }
 .section-accent { padding: 1.8rem 0; }
 .site-footer { margin-top: 0.6rem; }
+/* Tablet and small laptop: keep side-by-side layouts; phone: compact profile card */
+@media (max-width: 1080px) {
+  .hero-layout { grid-template-columns: minmax(0, 1fr) 260px; }
+  .split-layout { grid-template-columns: 1.15fr 0.85fr; }
+  .project-hero-grid { grid-template-columns: 1.05fr 0.95fr; }
+}
+@media (max-width: 820px) {
+  .hero-layout, .split-layout, .project-hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-layout > .profile-panel { width: 100%; display: grid; grid-template-columns: 130px minmax(0, 1fr); column-gap: 1.1rem; align-items: start; align-content: start; }
+  .hero-layout > .profile-panel .profile-visual { margin: 0; padding: 0; border: 0; background: none; grid-row: 1 / span 3; }
+}
+@media (max-width: 420px) {
+  .hero-layout > .profile-panel { grid-template-columns: 96px minmax(0, 1fr); }
+}
+@media (min-width: 821px) and (max-width: 1080px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
