@@ -1231,3 +1231,4 @@ dialog.viewer div { display: flex; justify-content: center; gap: 0.5rem; }
 @media (max-width: 640px) { .grid-4 { grid-template-columns: minmax(0, 1fr); } .grid-4.photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .image-card.top img { object-position: 50% 18%; }
 .credit { font-size: 0.82rem; color: var(--muted); margin: 0.9rem 0 0; }
+.feature-row[id] { scroll-margin-top: 150px; }
